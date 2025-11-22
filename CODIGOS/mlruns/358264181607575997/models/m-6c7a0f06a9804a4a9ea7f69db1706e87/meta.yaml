@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/user/MLOPS/proyecto%20final/CODIGOS/mlruns/358264181607575997/models/m-6c7a0f06a9804a4a9ea7f69db1706e87/artifacts
+creation_timestamp: 1763255176701
+experiment_id: '358264181607575997'
+last_updated_timestamp: 1763255206124
+model_id: m-6c7a0f06a9804a4a9ea7f69db1706e87
+model_type: null
+name: model
+source_run_id: 34474f1a2c6b4565ac4a2d68b4d6cf86
+status: 2
+status_message: null

@@ -1,0 +1,10 @@
+[('preprocessor', ColumnTransformer(transformers=[('ord',
+                                 OrdinalEncoder(categories=[['MI', 'SE', 'EN',
+                                                             'EX']]),
+                                 ['experience_level']),
+                                ('ohe',
+                                 OneHotEncoder(drop='first',
+                                               handle_unknown='ignore',
+                                               sparse_output=False),
+                                 ['employment_type', 'remote_ratio',
+                                  'company_size', 'job_category'])])), ('regressor', Lasso(random_state=42))]

@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/user/MLOPS/proyecto%20final/CODIGOS/mlruns/358264181607575997/34474f1a2c6b4565ac4a2d68b4d6cf86/artifacts
+end_time: 1763255206438
+entry_point_name: ''
+experiment_id: '358264181607575997'
+lifecycle_stage: active
+run_id: 34474f1a2c6b4565ac4a2d68b4d6cf86
+run_name: run_Lasso
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763255176055
+status: 3
+tags: []
+user_id: user

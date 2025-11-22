@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/user/MLOPS/proyecto%20final/CODIGOS/mlruns/496185873887705030/e379b067028147829bfedd5197bb3b7a/artifacts
+end_time: 1763255870982
+entry_point_name: ''
+experiment_id: '496185873887705030'
+lifecycle_stage: active
+run_id: e379b067028147829bfedd5197bb3b7a
+run_name: run_Ridge
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763255865890
+status: 3
+tags: []
+user_id: user
